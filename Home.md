@@ -5,5 +5,5 @@ much derps
 such wow
 
 ##Documentation##
-* Features
+* [Features](https://github.com/Kyzderp/StaffDerpsMod/wiki/Features)
 * [Commands](https://github.com/Kyzderp/StaffDerpsMod/wiki/Commands)
