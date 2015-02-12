@@ -6,4 +6,4 @@ such wow
 
 ##Documentation##
 * Features
-* Commands
+* [Commands](https://github.com/Kyzderp/StaffDerpsMod/wiki/Commands)
