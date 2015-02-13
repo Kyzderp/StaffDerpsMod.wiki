@@ -15,4 +15,4 @@ Running this command copies to your clipboard the owner's name of one of the pet
 
 ##Teleport to Chunk Coordinates##
 #####/sd chunk &lt;x&gt; &lt;z&gt; or /sd c &lt;x&gt; &lt;z&gt;#####
-This allows for easier teleporting to chunk coordinates without having to grab a calculator or manually type in the numbers. All you need is the keyword "mecha" with the x and z chunk coordinates, so you could run "/sd chunk Kyzeragon did conquer Mecha -16 7 for Shockerz fro" and it would TP you to -256 100 112 automatically. Just copy + paste.
+This allows for easier teleporting to chunk coordinates without having to grab a calculator or manually type in the numbers. All you need is the x and z chunk coordinates somewhere in the string, so you could run "/sd chunk Kyzeragon did conquer Mecha -16 7 for Shockerz fro" and it would TP you to -256 100 112 automatically. Just copy + paste.
