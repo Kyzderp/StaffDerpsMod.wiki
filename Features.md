@@ -17,18 +17,11 @@ Running this command copies to your clipboard the owner's name of one of the pet
 #####/sd chunk &lt;x&gt; &lt;z&gt; or /sd c &lt;x&gt; &lt;z&gt;#####
 This allows for easier teleporting to chunk coordinates without having to grab a calculator or manually type in the numbers. All you need is the x and z chunk coordinates somewhere in the string, so you could run "/sd chunk Kyzeragon did conquer Mecha -16 7 for Shockerz fro" and it would TP you to -256 100 112 automatically. Just copy + paste.
 
-##Quickly Grab Listed Items From Container##
-#####/sd grab &lt;item&gt;#####
-This specifies a list of items that can be grabbed quickly from an opened container by pressing the TAB key. Multiple items can be specified by separating the ID's/names by commas. For example, run "/sd grab 1,diamond_pickaxe". When you open a container such as a chest and press TAB, all the stone blocks and diamond pickaxes will move to your inventory.
-
-#####/sd grab#####
-This lists the items that you have currently specified to grab.
-
-#####/sd grab clear#####
-This clears the list of items to grab.
-
-#####/sd grab presets#####
-This lists the available presets for item lists. For example, the preset "trash" includes items like wooden tools, spider eyes, etc.
-
-#####/sd grab &lt;preset&gt;#####
-To actually use a preset, simply put the name of the preset where the item list usually goes. For example, run "/sd grab tooljunk". Then, when you open a chest and press TAB, all stone tools, fishing rods, etc. will move to your inventory. By running "/sd grab" after you have specified a preset, you can see what items are included in the preset.
+##Mob Cannon##
+First, bind it to a hotkey in Options &gt; Controls &gt; Summon Mob. Pressing this key will by default shoot out a pig with "velocity" of 2 in the direction you're facing.
+ 
+You can change this velocity by doing /sd scalar &lt;number&gt;. It takes numbers up to 9.
+ 
+You can also change the entity and its data, granted the entire command that will be run is under 80 characters:
+/sd summon Sheep ~ ~1 ~ {Attributes:[{Name:generic.maxHealth,Base:1}]}
+This will set it so whenever you press the hotkey it will launch a sheep with only 1 health.
